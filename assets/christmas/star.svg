@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="130" viewBox="0 0 560 130" role="img">
-<rect width="560" height="130" fill="#101f29"/><circle cx="36" cy="25" r="2" fill="#dbe9ed" opacity=".65"/><circle cx="510" cy="40" r="2" fill="#dbe9ed" opacity=".65"/><circle cx="82" cy="80" r="1.5" fill="#dbe9ed" opacity=".65"/><circle cx="467" cy="95" r="1.5" fill="#dbe9ed" opacity=".65"/><circle cx="145" cy="18" r="1" fill="#dbe9ed" opacity=".65"/><circle cx="420" cy="15" r="1" fill="#dbe9ed" opacity=".65"/>
-<g font-family="Arial, sans-serif" text-anchor="middle">
-<circle cx="280" cy="78" r="36" fill="#e9b85c" opacity=".08"/>
-<path d="M280 40 290 64 316 66 296 83 302 109 280 95 258 109 264 83 244 66 270 64Z" fill="#f9d487" stroke="#fff0bd" stroke-width="2"/>
-<text x="365" y="77" fill="#f9d487" font-size="12">RESUME ↗</text>
-<path d="M280 112 266 130H294Z" fill="#326651"/></g></svg>
